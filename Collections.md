@@ -1,21 +1,7 @@
 Collections is a json file that is hosted from some source wether it would be github or another server.
 the _json_ consists of a few values for each entry that aim to localize your game into a "Game Card"
 
-an example can consist of
-{
-  "name": "Official Collection",
-  "apps": [
-    {
-      "name": "Example HTML Game",
-      "author": "Developer",
-      "filename": "Link to game",
-      "banner": "DataURI or Link",
-      "description": "This is a game!",
-      "version": "1.0.0",
-      "color": "#FF0000"
-    }
-  ]
-}
+***
 
 ## Name
 As the name implies this is the name of your collection. this is what will seperate and group your games in case someone uses a large library
